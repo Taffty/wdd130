@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..700;1,400..700&family=IM+Fell+English:ital@0;1&display=swap');
+
+:root {
+    --primary-color: #2A1013;
+    --background-color: #140708;
+    --accent1-color: #C1272D;
+    --accent2-color: #E8BE5A;
+    --text-color: #F0E6E6;
+    --primary-font: 'Alegreya', serif;
+}
+
+body {
+    background-color: var(--background-color);
+    margin: 0;
+    color: var(--text-color);
+    font-family: var(--primary-font);
+}
+
+/* Header stuff */
+header {
+  font-weight: bold;
+  font-family: var(--primary-font);
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  color: var(--accent2-color);
+  background-color: var(--primary-color);
+  width: 100%;
+  padding-left: 30px;
+  position: sticky;
+  top: 0; 
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+nav {
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  font-size: large;
+}
+nav a {
+  color: var(--accent2-color);
+  padding: 5px 20px;
+  text-decoration: none;
+}
+nav a:hover {
+  color: var(--text-color);
+  cursor: pointer;
+}
+nav a.active {
+  border-bottom: 5px solid var(--accent1-color);
+}
+.logo {
+  max-width: 25px;
+  padding-right: 20px;
+  padding: 10px;
+  height: auto;
+}
+.titlelogo {
+  display: flex;
+  align-items: center;
+  padding: 0px;
+}
+.title {
+  padding: 15px;
+  font-size: 30px;
+  border-left: 5px solid var(--accent1-color);
+}
+/* End of header stuff */
+
+/* Footer Stuff */
+footer {
+    font-weight: bold;
+    font-family: var(--primary-font);
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-color);
+    background-color: var(--primary-color);
+    width: 100%;
+    padding: 20px;
+    flex: 1;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
+
+footer a{
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 5%;
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 1.4em;
+}
+footer a:hover {
+    background-color: var(--accent1-color);
+    cursor: pointer;
+    color: var(--accent2-color);
+}
+
+footer a.social {
+    color: var(--accent2-color);
+    font-size: 25px;
+    background-color: transparent;
+    border: 2px solid var(--primary-color);
+    cursor: pointer;
+    padding-inline: 10px;
+    padding-block: 5px;
+}
+
+footer a.social img {
+    width: 32px;
+    height: 32px;
+}
+
+footer a.social:hover {
+    border: 2px solid var(--accent1-color);
+}
+/* End of footer Stuff */
+
+.hero {
+    margin: 3%;
+    display: flex;
+    justify-content: space-between;
+    background-image: url("avatar.webp");
+    background-position: right top;
+    background-size: contain;
+    background-repeat: no-repeat;
+    min-height: 80vh;
+}
+
+.hero_content {
+    max-width: 600px;
+}
+
+.hero p {
+    font-size: 1.5em;
+}
+
+.hero img {
+    max-width: 00px;
+}
+
+.hero p:nth-of-type(1) {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+h1 {
+    margin: 0;
+    color: var(--accent2-color);
+    font-size: 3em;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--accent1-color);
+    color: var(--accent2-color);
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.5em;
+}
+
+.btn:hover {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+}
+
+.featured {
+    margin: -400px 10% 10%;
+}
+
+.featured p {
+    color: var(--accent2-color);
+    font-size: 2em;
+}
+
+.featuredhead {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.featuredhead a {
+    color: var(--text-color);
+    position: relative;
+    top: 5px;
+}
+
+.featuredhead a:hover {
+    color: var(--accent1-color);
+}
+
+.project-photo {
+    width: 100%;
+    display: block;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+}
+
+.projects {
+    margin: 5%;
+}
+
+.featured .projects {
+    margin: 0;
+}
+
+.projects-boxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    border-radius: 5px;
+    gap: 20px;
+}
+
+.projects-boxes > div {
+    background-color: var(--primary-color);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.preview {
+    aspect-ratio: 16/10;
+    overflow: hidden;
+}
+
+.preview iframe {
+    width: 400%;
+    height: 400%;
+    transform: scale(0.25);
+    transform-origin: top left;
+    border: none;
+    pointer-events: none;
+}
+
+.projects p {
+    color: var(--accent2-color);
+    font-size: 3em;
+    font-weight: bold;
+}
+
+.About {
+    font-size: 30px;
+    margin: 5%;
+}
